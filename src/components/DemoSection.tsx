@@ -120,7 +120,9 @@ export default function DemoSection() {
         setState({ kind: 'idle' });
         return;
       }
-      if ((data.error === 'not_configured' || data.error === 'send_failed') && site.demoEmail) {
+      // 404/405: a static host with no /api/demo behind it.
+      const noBackend = res.status === 404 || res.status === 405;
+      if ((noBackend || data.error === 'not_configured' || data.error === 'send_failed') && site.demoEmail) {
         // The site can't send email itself: hand the request to the visitor's email app instead.
         const subject = encodeURIComponent(`Demo request: ${parsed.request.company}`);
         const text = encodeURIComponent(demoEmailText(parsed.request));
