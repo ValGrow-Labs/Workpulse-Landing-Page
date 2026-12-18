@@ -16,7 +16,7 @@ const DIM_LABELS = [
   { key: 'h', text: 'Pauses when you step away' },
   { key: 'r', text: 'Simple rules, in order' },
 ] as const;
-const LAYER_LABELS = ['The app on each PC', 'Blocks of work', 'Safe upload', 'Sorting', 'Timesheet'];
+const LAYER_LABELS = ['The app on each computer', 'Blocks of work', 'Safe upload', 'Sorting', 'Timesheet'];
 
 const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const smooth = (a: number, b: number, x: number) => {

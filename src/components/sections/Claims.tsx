@@ -24,7 +24,7 @@ const PANELS: {
 }[] = [
   {
     big: "Always on",
-    line: "Starts with Windows and runs in the tray. Nobody has to remember anything.",
+    line: "Starts with the computer and runs quietly in the background. Nobody has to remember anything.",
     tone: "gold",
     icon: Power,
   },

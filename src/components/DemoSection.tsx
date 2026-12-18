@@ -24,8 +24,8 @@ type State =
 /** What a visitor can expect after pressing the button: a real sequence, so it is numbered. */
 const NEXT = [
   { title: 'A short call', body: 'We show WorkPulse on examples from your kind of work, and what it costs for a team your size.' },
-  { title: 'A pilot on a few PCs', body: 'Your project list goes in, and you see real hours land on real projects.' },
-  { title: 'Every PC, in minutes', body: 'Installing takes a couple of minutes per PC. After that it updates itself.' },
+  { title: 'A pilot on a few computers', body: 'Your project list goes in, and you see real hours land on real projects.' },
+  { title: 'Every computer, in minutes', body: 'Installing takes a couple of minutes per computer, on Windows, macOS or Linux. After that it updates itself.' },
 ];
 
 const inputCls =
@@ -261,7 +261,7 @@ export default function DemoSection() {
                       maxLength={MESSAGE_MAX}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder="How your projects are named, how many PCs, what you use today"
+                      placeholder="How your projects are named, how many computers, what you use today"
                       className={`${inputCls} resize-y`}
                     />
                   </Field>

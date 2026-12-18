@@ -14,14 +14,14 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 /** The five layers of the core, bottom to top: the real path an hour takes through WorkPulse. */
 const LAYERS = [
   {
-    name: 'The app on each PC',
+    name: 'The app on each computer',
     body: 'Every 5 seconds it notes which app and window are in front. If the keyboard and mouse go quiet for 10 minutes, it stops counting.',
     tag: 'Every 5 seconds',
   },
   {
     name: 'Blocks of work',
-    body: 'Time spent on the same window becomes one block of work. Blocks are kept on the PC first, so nothing is lost if the internet drops.',
-    tag: 'Kept on the PC first',
+    body: 'Time spent on the same window becomes one block of work. Blocks are kept on the computer first, so nothing is lost if the internet drops.',
+    tag: 'Kept on the computer first',
   },
   {
     name: 'Safe upload',
@@ -120,7 +120,7 @@ export default function Inside() {
                     </>
                   ) : (
                     <p className="text-pretty text-[1.1rem] text-muted">
-                      Everything WorkPulse does happens in five layers, from the PC on the desk to the approved timesheet.
+                      Everything WorkPulse does happens in five layers, from the computer on the desk to the approved timesheet.
                     </p>
                   )}
                 </motion.div>

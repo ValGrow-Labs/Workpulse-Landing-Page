@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
+import { AppleLogo, LinuxLogo, WindowsLogo } from '@phosphor-icons/react';
 import PoseMark from '@/components/PoseMark';
 import SceneMark from '@/components/SceneMark';
 import KineticText from '@/components/KineticText';
@@ -51,6 +52,18 @@ export default function Hero() {
                 How it works
               </PillButton>
             </div>
+            <p className="k-fade mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8rem] text-muted" style={{ animationDelay: '1.3s' }}>
+              <span>Runs on</span>
+              <span className="inline-flex items-center gap-1.5 text-ink">
+                <WindowsLogo size={16} aria-hidden="true" /> Windows
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-ink">
+                <AppleLogo size={16} aria-hidden="true" /> macOS
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-ink">
+                <LinuxLogo size={16} aria-hidden="true" /> Linux
+              </span>
+            </p>
           </div>
         </div>
 

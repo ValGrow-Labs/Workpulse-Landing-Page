@@ -23,15 +23,15 @@ const QUESTIONS = [
   },
   {
     q: 'Which computers does it run on?',
-    a: 'The desktop app runs on Windows 10 and 11. Managers and staff use the dashboard in any modern browser, on a computer or a phone.',
+    a: 'The desktop app runs on Windows, macOS and Linux. Managers and staff use the dashboard in any modern browser, on a computer or a phone.',
   },
   {
     q: 'What happens when someone is offline?',
-    a: 'WorkPulse keeps recording on the PC and sends everything once the connection is back. Nothing is lost.',
+    a: 'WorkPulse keeps recording on the computer and sends everything once the connection is back. Nothing is lost.',
   },
   {
     q: 'How do we get started?',
-    a: 'Book a demo. We show WorkPulse on examples from your kind of work, import your project list, and set up the rules with you. Installing the app takes a couple of minutes per PC.',
+    a: 'Book a demo. We show WorkPulse on examples from your kind of work, import your project list, and set up the rules with you. Installing the app takes a couple of minutes per computer.',
   },
 ];
 

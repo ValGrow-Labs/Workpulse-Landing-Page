@@ -44,7 +44,7 @@ export default function Wordmark() {
         WorkPulse
       </p>
       <p className="mt-6 max-w-[34rem] px-5 text-balance text-center text-[1.1rem] text-muted">
-        One small app on every PC, and your company&rsquo;s own server. That is the whole system.
+        One small app on every computer, and your company&rsquo;s own server. That is the whole system.
       </p>
     </section>
   );

@@ -9,7 +9,7 @@ const APPS = [
   { name: 'PDF files', icon: FilePdf, note: 'The file’s name and folder.' },
   { name: 'Teams', icon: MicrosoftTeamsLogo, note: 'The name of the meeting.' },
   { name: 'Outlook', icon: MicrosoftOutlookLogo, note: 'Counted as Email & admin.' },
-  { name: 'File Explorer', icon: FolderOpen, note: 'The folder you are in.' },
+  { name: 'Your folders', icon: FolderOpen, note: 'Explorer, Finder or Files: the folder you are in.' },
 ];
 
 /** Works with what is already on the PC: each app on its own little pedestal, with what WorkPulse reads from it. */
@@ -20,7 +20,7 @@ export default function Apps() {
       <div className="mx-auto max-w-page px-5 sm:px-8">
         <Reveal>
           <h2 id="apps-title" className="wide max-w-[18ch] text-balance text-[clamp(2.4rem,5vw,4.8rem)] font-extrabold leading-[0.92] tracking-[-0.045em] text-ink">
-            Works with what&rsquo;s already on the PC.
+            Works with what&rsquo;s already on the computer.
           </h2>
           <p className="mt-6 max-w-[34rem] text-pretty text-[1.1rem] text-muted">Nobody changes how they work. WorkPulse reads what each app already shows.</p>
         </Reveal>

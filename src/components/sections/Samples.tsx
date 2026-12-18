@@ -140,7 +140,7 @@ export default function Samples() {
               </h2>
               <p className="mt-5 max-w-[38rem] text-pretty text-[1.08rem] text-muted">
                 One check every 5 seconds notes the app and the window in front. Time on the same window becomes one block of
-                work, and those blocks are what leave the PC.
+                work, and those blocks are what leave the computer.
               </p>
             </div>
             <p className="narrow tabular font-mono text-[clamp(1.6rem,3vw,2.6rem)] text-ink" aria-hidden="true">

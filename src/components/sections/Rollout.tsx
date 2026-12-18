@@ -13,17 +13,17 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 const TIERS = [
   {
     tab: 'Pilot',
-    title: 'A few PCs first',
+    title: 'A few computers first',
     body: 'Your project list goes in, the rules are set up with you, and you watch real hours land on real projects.',
     facts: [
       { icon: UploadSimple, text: 'Your project list imported' },
       { icon: ListChecks, text: 'Rules and client names set up with you' },
-      { icon: Desktop, text: 'A couple of minutes to install per PC' },
+      { icon: Desktop, text: 'A couple of minutes to install per computer' },
     ],
   },
   {
     tab: 'One office',
-    title: 'Every PC in one office',
+    title: 'Every computer in one office',
     body: 'Timesheets submit themselves each Monday, managers approve them, and email and admin time gets its own categories.',
     facts: [
       { icon: CheckSquareOffset, text: 'Weekly approvals by managers' },
@@ -34,7 +34,7 @@ const TIERS = [
   {
     tab: 'Every branch',
     title: 'The whole company',
-    body: 'Your company gets its own copy of WorkPulse, on its own address, with every PC in the company on it.',
+    body: 'Your company gets its own copy of WorkPulse, on its own address, with every computer in the company on it.',
     facts: [
       { icon: Database, text: 'Your own server and database' },
       { icon: ArrowsClockwise, text: 'The desktop app updates itself' },
@@ -60,7 +60,7 @@ export default function Rollout() {
       <div className="mx-auto max-w-page px-5 sm:px-8">
         <Reveal>
           <h2 id="rollout-title" className="wide text-balance text-center text-[clamp(2.8rem,7vw,7.4rem)] font-extrabold uppercase leading-[0.88] tracking-[-0.05em] text-ink glow-text">
-            Start small. Then every PC.
+            Start small. Then every computer.
           </h2>
         </Reveal>
 

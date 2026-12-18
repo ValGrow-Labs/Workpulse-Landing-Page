@@ -106,7 +106,7 @@ export default function Offline() {
             Unplug it. Nothing is lost.
           </h2>
           <p className="mt-6 max-w-[30rem] text-pretty text-[1.1rem] text-muted">
-            Without a connection, WorkPulse keeps recording on the PC. When the connection is back, the waiting work uploads, in
+            Without a connection, WorkPulse keeps recording on the computer. When the connection is back, the waiting work uploads, in
             order. Try it.
           </p>
         </Reveal>
@@ -119,7 +119,7 @@ export default function Offline() {
                   {/* This PC */}
                   <div>
                     <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-ink">
-                      <Desktop size={18} aria-hidden="true" /> This PC
+                      <Desktop size={18} aria-hidden="true" /> This computer
                     </div>
                     <p className="mt-1 text-[0.78rem] text-muted">{queue.length ? `${queue.length} waiting to upload` : 'Nothing waiting'}</p>
                     <ul className="mt-4 min-h-[13.5rem] space-y-2 rounded-2xl bg-white/[0.06] p-2.5 shadow-[inset_0_0_0_1px_rgba(244,238,226,0.1)]">
@@ -162,7 +162,7 @@ export default function Offline() {
                     ? queue.length
                       ? 'Back online. Catching up.'
                       : 'Online. Work uploads as it happens.'
-                    : 'Offline. Still recording on the PC.'}
+                    : 'Offline. Still recording on the computer.'}
                 </p>
                 <button
                   type="button"
