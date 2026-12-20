@@ -7,6 +7,7 @@ import SceneMark from '@/components/SceneMark';
 import KineticText from '@/components/KineticText';
 import PillButton from '@/components/PillButton';
 import { useScrub } from '@/lib/scrub';
+import { demoHref } from '@/lib/site';
 
 /**
  * The opening scene. On a cobalt blueprint the WorkPulse core is drawn to scale; as you scroll, the drawing
@@ -47,7 +48,7 @@ export default function Hero() {
               live hours for every project.
             </p>
             <div className="k-fade mt-7 flex flex-wrap items-center gap-3" style={{ animationDelay: '1.15s' }}>
-              <PillButton href="#demo">Book a demo</PillButton>
+              <PillButton href={demoHref}>Book a demo</PillButton>
               <PillButton href="#how" variant="ghost">
                 How it works
               </PillButton>

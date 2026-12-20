@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import Logo from './Logo';
-import { navLinks } from '@/lib/site';
+import { demoHref, navLinks } from '@/lib/site';
 
 const EASE = [0.32, 0.72, 0, 1] as const;
 
@@ -62,7 +62,9 @@ export default function Nav() {
             ))}
           </nav>
           <a
-            href="#demo"
+            href={demoHref}
+            target="_blank"
+            rel="noopener noreferrer"
             className="semiwide hidden rounded-full bg-gold px-5 py-2.5 text-[0.88rem] font-semibold text-night shadow-[inset_0_1px_0_rgba(255,255,255,0.45),0_10px_30px_-12px_rgba(226,182,78,0.8)] transition-[background-color,transform] duration-500 ease-silk hover:bg-[#EBC870] active:scale-[0.98] sm:inline-block"
           >
             Book a demo
@@ -112,7 +114,9 @@ export default function Nav() {
               </ul>
             </nav>
             <motion.a
-              href="#demo"
+              href={demoHref}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setOpen(false)}
               className="semiwide self-start rounded-full bg-gold px-7 py-3.5 text-[1.05rem] font-semibold text-night"
               initial={{ opacity: 0, y: 20 }}

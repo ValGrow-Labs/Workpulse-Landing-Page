@@ -7,9 +7,12 @@ export const site = {
   title: 'WorkPulse: project hours and timesheets, without the timers',
   description:
     'WorkPulse turns the files, folders, apps and meetings your team already works in into accurate project hours and weekly timesheets. Nobody starts a timer.',
-  /** Shown when the demo form can't send by itself: the visitor emails this address instead. */
-  demoEmail: process.env.NEXT_PUBLIC_DEMO_EMAIL || '',
+  /** "Book a demo" opens a WhatsApp chat with this number. */
+  whatsapp: '+94 76 222 7770',
 };
+
+/** Every "Book a demo" button opens WhatsApp with this link. */
+export const demoHref = `https://wa.me/94762227770?text=${encodeURIComponent("Hi, I'd like to book a WorkPulse demo.")}`;
 
 export const navLinks = [
   { label: 'Intro', href: '#top' },
@@ -18,5 +21,3 @@ export const navLinks = [
   { label: 'Privacy', href: '#privacy' },
   { label: 'Rollout', href: '#rollout' },
 ] as const;
-
-export const teamSizes = ['1-25 people', '26-100 people', '101-500 people', 'More than 500 people'] as const;

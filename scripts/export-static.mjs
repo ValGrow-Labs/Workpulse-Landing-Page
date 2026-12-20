@@ -1,6 +1,5 @@
 // Builds a static copy of the site into out/, ready to upload to any web host.
-// The /api/demo route needs a server, so it is set aside for the build and put back afterwards;
-// on a static host the demo form falls back to the visitor's email app (NEXT_PUBLIC_DEMO_EMAIL).
+// Any src/app/api routes need a server, so they are set aside for the build and put back afterwards.
 import { spawnSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 

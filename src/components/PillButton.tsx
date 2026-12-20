@@ -81,7 +81,12 @@ export default function PillButton({
 
   if (href) {
     return (
-      <motion.a ref={ref as React.Ref<HTMLAnchorElement>} href={href} onClick={onClick} className={cls} style={{ x, y }} onPointerMove={move} onPointerLeave={leave}>
+      <motion.a
+        ref={ref as React.Ref<HTMLAnchorElement>}
+        href={href}
+        // Off-site links (WhatsApp) open in a new tab.
+        {...(/^https?:/.test(href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+        onClick={onClick} className={cls} style={{ x, y }} onPointerMove={move} onPointerLeave={leave}>
         {inner}
       </motion.a>
     );

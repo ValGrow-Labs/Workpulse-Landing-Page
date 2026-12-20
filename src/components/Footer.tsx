@@ -5,7 +5,7 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Logo from './Logo';
 import PillButton from './PillButton';
-import { navLinks, site } from '@/lib/site';
+import { demoHref, navLinks, site } from '@/lib/site';
 import SceneMark from '@/components/SceneMark';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -43,7 +43,7 @@ export default function Footer() {
         <div className="max-w-[26rem]">
           <Logo withCompany />
           <p className="mt-5 text-pretty text-muted">Accurate project hours and timesheets from the work your team already does.</p>
-          <PillButton href="#demo" className="mt-8">
+          <PillButton href={demoHref} className="mt-8">
             Book a demo
           </PillButton>
         </div>

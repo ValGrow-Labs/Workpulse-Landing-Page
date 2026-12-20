@@ -10,7 +10,6 @@ on it is made up.
 - Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS 3
 - Motion: three.js (the 3D WorkPulse core), GSAP with ScrollTrigger, Framer Motion, Lenis (smooth scrolling)
 - Icons: Phosphor (`@phosphor-icons/react`)
-- Nodemailer, for the demo form's email
 - Fonts: Archivo, a variable font with a width axis, and JetBrains Mono (only for the system's logs and data), both loaded through `next/font`
 - Look: a run of coloured chapters, no black (navy, rust, violet, emerald, thermal purple, cobalt, teal, wine, cream, gold), with ValGrow
   gold for actions and highlights; colours are in `tailwind.config.ts` and `src/lib/scenes.ts`
@@ -19,7 +18,7 @@ on it is made up.
 
 ```bash
 npm install
-cp .env.example .env.local   # optional: fill in SMTP to test the form's email
+cp .env.example .env.local   # optional
 npm run dev                  # http://localhost:3100
 ```
 
@@ -67,34 +66,23 @@ Most chapters hold the screen still while you scroll (`src/lib/scrub.ts` ties a 
 | Industries | `Marquee.tsx` | Industries in large type; speeds up and leans with scrolling |
 | Rollout | `Rollout.tsx` | Tabs for pilot, one office and every branch; the core multiplies to 1, 3 and 9 copies |
 | FAQ | `Faq.tsx` | Accordion |
-| Book a demo | `DemoSection.tsx`, `TimeOnPage.tsx`, `src/app/api/demo/route.ts` | A live count of the visitor's own time on the page, then the form |
+| Book a demo | `DemoSection.tsx`, `TimeOnPage.tsx` | A live count of the visitor's own time on the page, then a button that opens WhatsApp |
 | Footer | `Footer.tsx` | The wordmark rises and widens as the page ends |
 
 Content to edit lives in `src/lib/`:
 
-- `site.ts`: name, title, description, nav links, team sizes.
+- `site.ts`: name, title, description, nav links, and the WhatsApp number every "Book a demo" button opens.
 - `rules.ts`: the matching rules in plain words and the made-up example projects (Halden rebrand, Veron audit, Kestrel
   Tower). The page is written for people from any industry: no project codes, file paths or technical terms.
-- `demo-request.ts`: the form's industries, checks and the email text.
 
 Every animation respects the visitor's "reduce motion" setting. With it on, there is no smooth scrolling, the core
 skips the opening drawing and jumps between poses instead of gliding, and the scrolling demos show their finished
 state. Without WebGL, the core simply isn't there and every section still reads on its own.
 
-## The demo form
+## Book a demo
 
-The form posts to `/api/demo`, which emails the request to `DEMO_TO` over SMTP. The email's Reply-To is the visitor,
-so replying in your mail app reaches them.
-
-- **Field checks:** fields are checked in the browser and again on the server.
-- **Bot trap:** a hidden field catches bots. Those get a normal-looking answer and nothing is sent.
-- **Rate limit:** each visitor can send at most 5 requests per 10 minutes. The limit is kept in memory, per server.
-- **When it can't send:** if SMTP isn't set up, or the mail server refuses, the form opens the visitor's own email app
-  with the request already written, addressed to `NEXT_PUBLIC_DEMO_EMAIL`.
-  - If that isn't set either, the visitor sees "The request didn't go through".
-  - The server log says what is missing.
-
-All settings are listed in `.env.example`.
+Every "Book a demo" button (nav, hero, demo section, footer) opens a WhatsApp chat with +94 76 222 7770 in a new tab,
+with a short message already typed. The number and message are `demoHref` in `src/lib/site.ts`.
 
 ## Deploy on Coolify
 
@@ -103,7 +91,5 @@ All settings are listed in `.env.example`.
 2. **Port:** 3000. **Start command:** `npm start`; Nixpacks finds it on its own.
 3. **Domain:** give the site its own domain. Never reuse a domain a company's WorkPulse dashboard or API runs on.
 4. **Environment variables:** from `.env.example`.
-   - Tick **Build Variable** for `NEXT_PUBLIC_SITE_URL` and `NEXT_PUBLIC_DEMO_EMAIL`. They are baked in at build time,
-     so change them and redeploy.
-   - `SMTP_*` and `DEMO_TO` are read when the site runs.
-5. **Deploy**, then send yourself a test request from the form.
+   - Tick **Build Variable** for `NEXT_PUBLIC_SITE_URL`. It is baked in at build time, so change it and redeploy.
+5. **Deploy**, then press "Book a demo" and check that WhatsApp opens.
